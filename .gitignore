@@ -1,0 +1,21 @@
+# Node.js
+node_modules/
+package-lock.json
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+*.class
+
+# IDE
+*.idea/
+*.vscode/
+*.jetbrains
+
+# Environment configurations
+.env
+.env.local
+.env.test
+.env.production
